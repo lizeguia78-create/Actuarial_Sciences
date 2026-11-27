@@ -1,0 +1,60 @@
+
+================================================================================
+Incendios daneses (mDKK 1985)  (entrenamiento < 1988: n = 1504; prueba: n = 663; u = 9.97, xi = 0.492; xi entrenamiento = 0.399)
+================================================================================
+años                   11.0000
+media                 197.0000
+varianza              971.4000
+var/media               4.9310
+D                      49.3096
+gl                     10.0000
+p_valor_Poisson         0.0000
+r_binomial_negativa    50.1149
+logver_Poisson        -63.9754
+logver_BN             -52.9527
+AIC_Poisson           129.9508
+AIC_BN                109.9053
+        modelo     KS  p (bootstrap)  Q50 modelo  Q75 modelo  Q50 empírico  Q75 empírico
+     Lognormal 0.1375         0.0000      2.1967      3.5622        1.7782        2.9670
+Empírica + GPD 0.0051            NaN      1.7781      2.9668        1.7782        2.9670
+        modelo  nivel  cuantil ajustado  excedencias  esperadas  p_binomial
+     Lognormal 0.9000            5.2839           81    66.3000      0.0604
+     Lognormal 0.9500            6.7827           55    33.1500      0.0003
+     Lognormal 0.9900           10.8353           35     6.6300      0.0000
+Empírica + GPD 0.9000            5.4018           79    66.3000      0.1053
+Empírica + GPD 0.9500            8.8467           44    33.1500      0.0606
+Empírica + GPD 0.9900           25.2852           11     6.6300      0.1118
+            modelo      u  exceso medio del modelo
+         Lognormal 8.7698                   2.8965
+    Empírica + GPD 8.7698                  12.0712
+Observado (prueba) 8.7698                  15.6820
+
+================================================================================
+Ciclones tropicales en México (mdp 2024)  (entrenamiento < 2017: n = 97; prueba: n = 54; u = 1886.43, xi = 0.959; xi entrenamiento = 1.035)
+================================================================================
+años                   25.0000
+media                   6.0400
+varianza               18.5400
+var/media               3.0695
+D                      73.6689
+gl                     24.0000
+p_valor_Poisson         0.0000
+r_binomial_negativa     2.9185
+logver_Poisson        -77.7687
+logver_BN             -68.2749
+AIC_Poisson           157.5373
+AIC_BN                140.5498
+        modelo     KS  p (bootstrap)  Q50 modelo  Q75 modelo  Q50 empírico  Q75 empírico
+     Lognormal 0.1090         0.0050    249.1317  2,027.9539      502.7093    2,445.3102
+Empírica + GPD 0.0277            NaN    491.9191  2,387.7551      502.7093    2,445.3102
+        modelo  nivel  cuantil ajustado  excedencias  esperadas  p_binomial
+     Lognormal 0.9000       13,853.8138            2     5.4000      0.1696
+     Lognormal 0.9500       40,706.6059            1     2.7000      0.5249
+     Lognormal 0.9900      307,421.5355            0     0.5400      1.0000
+Empírica + GPD 0.9000        8,172.4855            2     5.4000      0.1696
+Empírica + GPD 0.9500       17,426.2152            1     2.7000      0.5249
+Empírica + GPD 0.9900       94,938.9062            0     0.5400      1.0000
+            modelo          u  exceso medio del modelo
+         Lognormal 2,190.3039              95,762.2804
+    Empírica + GPD 2,190.3039                      inf
+Observado (prueba) 2,190.3039               8,960.6249
